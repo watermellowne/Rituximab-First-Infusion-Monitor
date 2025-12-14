@@ -1,0 +1,89 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #0c2461, #1e3799);
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 15px;
+    color: white;
+}
+
+.controls {
+    margin-bottom: 15px;
+}
+
+button[name="start"] {
+    padding: 8px 12px;
+    margin-right: 8px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: linear-gradient(to right, #10b981, #34d399);
+    color: white;
+}
+
+button[name="increase"] {
+    padding: 8px 12px;
+    margin-right: 8px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: linear-gradient(to right, #3b82f6, #60a5fa);
+    color: white;
+}
+
+button[name="decrease"] {
+    padding: 8px 12px;
+    margin-right: 8px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: linear-gradient(to right, #f59e0b, #fbbf24);
+    color: white;
+}
+
+button[name="start"]:hover {
+    background: linear-gradient(to right, #0da271, #2bc18d);
+    box-shadow: 0 5px 15px rgba(16, 185, 129, 0.4);
+}
+
+button[name="increase"]:hover {
+    background: linear-gradient(to right, #2563eb, #4f87f9);
+    box-shadow: 0 5px 15px rgba(59, 130, 246, 0.4);
+}
+
+button[name="decrease"]:hover {
+    background: linear-gradient(to right, #d97706, #fbbf24);
+    box-shadow: 0 5px 15px rgba(245, 158, 11, 0.4);
+}
+
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.alert {
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.critical {
+    background: #ffcccc;
+}
+
+.warning {
+    background: #fff3cd;
+}
+
+.info {
+    background: #d1ecf1;
+} 
+
+

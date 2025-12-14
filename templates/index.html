@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rituximab First Infusion Monitor</title>
+    <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script> 
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+<body>
+
+<h1>Rituximab First Infusion Protocol</h1>
+
+<div class="controls">
+    <button name="start" onclick="startInfusion()">Start Infusion</button>
+    <button name="increase" onclick="increaseRate()">Increase Rate (+50 mg/hr)</button>
+    <button name="decrease" onclick="decreaseRate()">Decrease Rate (-50 mg/hr)</button>
+</div>
+
+<div class="card">
+    <p><b>Status:</b> <span id="status">-</span></p>
+    <p><b>Rate:</b> <span id="rate">-</span> mg/hr</p>
+    <p><b>Dose Remaining:</b> <span id="dose">-</span> mg</p>
+    <p><b>Elapsed Time:</b> <span id="time">-</span> min</p>
+    <p><b>Trend:</b> <span id="trend">-</span></p>
+</div>
+
+<div class="card">
+    <h4>Alerts</h4>
+    <div id="alerts"></div>
+</div>
+
+<script src="{{ url_for('static', filename='scripts.js') }}"></script>
+
+</body>
+</html>
